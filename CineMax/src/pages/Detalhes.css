@@ -1,0 +1,172 @@
+.detalhes-filme {
+  min-height: 100vh;
+  padding: 80px 8%;
+  background: linear-gradient(135deg, #080b0c, #111a1a);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.detalhes-poster {
+  flex-shrink: 0;
+}
+
+.detalhes-poster img {
+  width: 320px;
+  max-width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.5);
+  border: 1px solid #253535;
+}
+
+.detalhes-conteudo {
+  flex: 1;
+  min-width: 0;
+}
+
+.detalhes-conteudo h1 {
+  font-size: clamp(32px, 4vw, 48px);
+  margin-bottom: 18px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.detalhes-informacoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.detalhes-informacoes span {
+  background: #1c2929;
+  border: 1px solid #304242;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: #cbd5d5;
+  font-size: 14px;
+}
+
+.detalhes-genero {
+  color: #2dd4bf;
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+
+.detalhes-nota {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #172323;
+  border: 1px solid #294040;
+  padding: 12px 18px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.detalhes-nota span {
+  color: #f5c518;
+  font-size: 24px;
+}
+
+.detalhes-nota strong {
+  font-size: 22px;
+  color: #ffffff;
+}
+
+.detalhes-nota small {
+  color: #aab4b4;
+  font-size: 14px;
+}
+
+.detalhes-conteudo h2 {
+  font-size: 24px;
+  color: #2dd4bf;
+  margin-bottom: 15px;
+}
+
+.detalhes-conteudo > p {
+  color: #b9c3c3;
+  line-height: 1.9;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.detalhes-extra {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #253535;
+}
+
+.detalhes-extra p {
+  color: #aab4b4;
+  line-height: 1.8;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.detalhes-extra strong {
+  color: #ffffff;
+}
+
+.botao-voltar {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 22px;
+  background: #2dd4bf;
+  color: #081110;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.botao-voltar:hover {
+  background: #14b8a6;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(45, 212, 191, 0.2);
+}
+
+@media (max-width: 900px) {
+  .detalhes-filme {
+    flex-direction: column;
+    padding: 50px 6%;
+    gap: 35px;
+    align-items: center;
+  }
+
+  .detalhes-poster img {
+    width: 280px;
+  }
+
+  .detalhes-conteudo {
+    width: 100%;
+  }
+}
+
+@media (max-width: 500px) {
+  .detalhes-filme {
+    padding: 35px 5%;
+  }
+
+  .detalhes-poster img {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .detalhes-conteudo h1 {
+    font-size: 30px;
+  }
+
+  .detalhes-conteudo > p {
+    font-size: 14px;
+  }
+
+  .detalhes-extra p {
+    font-size: 14px;
+  }
+}
